@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+* Built and tested on Elixir 1.20.5 / OTP 29.1.3, pinned in `.tool-versions`.
+  Still runs on `~> 1.19`.
+
 ## 1.0.0
 
 The first stable release. Everything in 0.1.0, and:
